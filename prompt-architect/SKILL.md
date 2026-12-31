@@ -1,5 +1,5 @@
 ---
-name: prompt-rewriter
+name: prompt-architect
 description: Rewrites, diagnoses, and adapts rough ideas or underperforming prompts into precise, self-contained prompts tailored to a target AI system (chat LLMs, reasoning models, coding/IDE agents, browser agents, image/video/3D/voice generators, and workflow tools). Activate only when the user explicitly asks to write, rewrite, fix, audit, or port a prompt.
 file_names:
   - README.md
@@ -7,7 +7,7 @@ file_names:
   - references/anti-patterns.md
 ---
 
-# Prompt Rewriter & Multi-Platform Architect
+# Prompt Architect — Multi-Platform Prompt Engineering & Diagnostics
 
 ## 1. Activation Boundaries & Core Operating Principles
 
@@ -218,6 +218,6 @@ Load companion files on demand—do not read both unless a single request requir
 - [references/anti-patterns.md](references/anti-patterns.md) — 28 prompt failure modes with symptoms, root causes, and before/after repairs.
 
 ### Attribution
-- Original `prompt-rewriter` concept and repository by **A. Mezine** (`amezine/skillset`, MIT License).
+- Created and maintained by **A. Mezine** in [`amezine/agent-skills`](https://github.com/amezine/agent-skills) (MIT License), evolving from the original `prompt-rewriter` foundation.
 - Multi-domain routing scope and progressive-disclosure skill architecture inspired by **Nidhin Joseph Nelson's [`prompt-master`](https://github.com/nidhinjs/prompt-master)** (MIT License), re-architected from scratch in original prose.
 - Co-designed and adapted with assistance from **Gemini Carbon**.

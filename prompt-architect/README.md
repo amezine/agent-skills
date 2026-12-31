@@ -1,12 +1,12 @@
-# `prompt-rewriter`
+# Prompt Architect — Multi-Platform Prompt Engineering & Diagnostics
 
-An original, multi-platform prompt-engineering Agent Skill for rewriting vague drafts, diagnosing failure modes, and architecting first-try prompts across chat LLMs, native reasoning models, autonomous coding/IDE agents, browser operators, multimodal media engines, and workflow automation tools.
+An original, multi-platform prompt-engineering Agent Skill (`/prompt-architect`) for rewriting vague drafts, diagnosing failure modes, and architecting first-try prompts across chat LLMs, native reasoning models, autonomous coding/IDE agents, browser operators, multimodal media engines, and workflow automation tools.
 
 ---
 
 ## Core Philosophy
 
-Most prompt tools inflate short ideas into verbose essays. `prompt-rewriter` enforces four strict engineering rules:
+Most prompt tools inflate short ideas into verbose essays. `prompt-architect` enforces four strict engineering rules:
 
 1. **Preserve Author Intent & Constraints**: Every goal, preference, and boundary stated by the author survives intact—never silently altered.
 2. **Zero-Filler Compression**: Pleasantries, hedging, meta-commentary, and speculative prompting gimmicks are stripped so every token is load-bearing.
@@ -18,7 +18,7 @@ Most prompt tools inflate short ideas into verbose essays. `prompt-rewriter` enf
 ## Skill Layout
 
 ```text
-prompt-rewriter/
+prompt-architect/
 ├── SKILL.md                      # Main Agent Skill instructions, 9-factor matrix & platform routing
 ├── references/
 │   ├── templates.md              # 13 structural blueprints loaded on demand
@@ -43,43 +43,43 @@ prompt-rewriter/
 ## Installation
 
 ### Google Antigravity
-Copy the `prompt-rewriter` directory into your workspace `.agents/skills/` folder or global `~/.gemini/config/skills/` folder:
+Copy the `prompt-architect` directory into your workspace `.agents/skills/` folder or global `~/.gemini/config/skills/` folder:
 
 ```bash
-git clone https://github.com/amezine/skillset.git /tmp/amezine-skillset
+git clone https://github.com/amezine/agent-skills.git /tmp/amezine-agent-skills
 mkdir -p .agents/skills
-cp -R /tmp/amezine-skillset/prompt-rewriter .agents/skills/prompt-rewriter
-rm -rf /tmp/amezine-skillset
+cp -R /tmp/amezine-agent-skills/prompt-architect .agents/skills/prompt-architect
+rm -rf /tmp/amezine-agent-skills
 ```
 
 ### Claude Code / Claude.ai
-- **Claude Code**: Copy `prompt-rewriter/` into `~/.claude/skills/prompt-rewriter` (global) or `.claude/skills/prompt-rewriter` (workspace).
-- **Claude.ai Web**: Zip the `prompt-rewriter/` folder (`zip -r prompt-rewriter.zip prompt-rewriter`) and upload it under **Settings / Plugins -> Skills -> Add Skill**.
+- **Claude Code**: Copy `prompt-architect/` into `~/.claude/skills/prompt-architect` (global) or `.claude/skills/prompt-architect` (workspace).
+- **Claude.ai Web**: Zip the `prompt-architect/` folder (`zip -r prompt-architect.zip prompt-architect`) and upload it under **Settings / Plugins -> Skills -> Add Skill**.
 
 ### Cursor / Windsurf / Codex / Chat LLMs
-Reference `prompt-rewriter/SKILL.md` (and `references/` as needed) in `.agents/skills/prompt-rewriter/SKILL.md`, workspace rules, or attach `SKILL.md` directly in a chat session when rewriting prompts.
+Reference `prompt-architect/SKILL.md` (and `references/` as needed) in `.agents/skills/prompt-architect/SKILL.md`, workspace rules, or attach `SKILL.md` directly in a chat session when rewriting prompts.
 
 ---
 
 ## Usage Examples
 
-Invoke naturally or via `/prompt-rewriter`:
+Invoke naturally or via `/prompt-architect`:
 
 ```text
-/prompt-rewriter Rewrite this vague prompt for Gemini:
+/prompt-architect Rewrite this vague prompt for Gemini:
 "Can you summarize the attached contract and tell me if anything looks risky?"
 ```
 
 ```text
-/prompt-rewriter Write a Claude Code prompt to migrate `services/billing` from Express to Fastify without touching database migrations or `.env`.
+/prompt-architect Write a Claude Code prompt to migrate `services/billing` from Express to Fastify without touching database migrations or `.env`.
 ```
 
 ```text
-/prompt-rewriter I have an existing architectural render. Write an image-editing prompt to change midday overcast lighting to warm dusk without altering the building geometry.
+/prompt-architect I have an existing architectural render. Write an image-editing prompt to change midday overcast lighting to warm dusk without altering the building geometry.
 ```
 
 ```text
-/prompt-rewriter Audit this overloaded one-shot prompt, strip any unsafe patterns, and split it into sequential stages for Cursor:
+/prompt-architect Audit this overloaded one-shot prompt, strip any unsafe patterns, and split it into sequential stages for Cursor:
 [paste existing prompt]
 ```
 
@@ -87,8 +87,8 @@ Invoke naturally or via `/prompt-rewriter`:
 
 ## Attribution & Credits
 
-- **Author & Repository**: Created and maintained by **A. Mezine** in [`amezine/skillset`](https://github.com/amezine/skillset) under the MIT License, building upon the original `prompt-rewriter` foundation.
-- **Architectural Inspiration**: Multi-domain platform routing breadth, progressive-disclosure `references/` organization, and diagnostic coverage were inspired by **Nidhin Joseph Nelson's [`prompt-master`](https://github.com/nidhinjs/prompt-master)** (released under the MIT License, Copyright (c) 2026 Nidhin Joseph Nelson). All prose, taxonomies, structural blueprints, diagnostic entries, and examples in `amezine/skillset` are independently authored from scratch with zero verbatim copying, in full compatibility with the MIT License.
+- **Author & Repository**: Created and maintained by **A. Mezine** in [`amezine/agent-skills`](https://github.com/amezine/agent-skills) under the MIT License, evolving from the original `prompt-rewriter` foundation.
+- **Architectural Inspiration**: Multi-domain platform routing breadth, progressive-disclosure `references/` organization, and diagnostic coverage were inspired by **Nidhin Joseph Nelson's [`prompt-master`](https://github.com/nidhinjs/prompt-master)** (released under the MIT License, Copyright (c) 2026 Nidhin Joseph Nelson). All prose, taxonomies, structural blueprints, diagnostic entries, and examples in `amezine/agent-skills` are independently authored from scratch with zero verbatim copying, in full compatibility with the MIT License.
 - **AI Design & Adaptation Credit**: Co-designed, structured, and adapted with assistance from **Gemini Carbon**.
 
 ---
